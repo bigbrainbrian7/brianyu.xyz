@@ -3,9 +3,7 @@ layout: post
 title:  "10 Essential Steps to Win CyberPatriot"
 date:   2026-10-02
 categories: CyberPatriot
----
-
-CyberPatriot is one of those competitions in which the time you put in is what you get out. As with anything else, there's ways to use your time better, and ways to use it worse. Here, I try to document what's worked best for me.
+description: CyberPatriot is one of those competitions in which the time you put in is what you get out. As with anything else, there's ways to use your time better, and ways to use it worse. Here, I try to document what's worked best for me.
 
 ---
 

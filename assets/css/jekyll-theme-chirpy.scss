@@ -1,0 +1,20 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+#avatar img {
+  scale: 1.2;
+  translate: 0 -4px; /* x y: negative y moves the picture up, negative x moves it left */
+}
