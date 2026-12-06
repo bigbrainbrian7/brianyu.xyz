@@ -3,7 +3,7 @@ layout: post
 title:  "10 Essential Steps to Win CyberPatriot"
 date:   2026-10-02
 categories: CyberPatriot
-description: CyberPatriot is one of those competitions in which the time you put in is what you get out. As with anything else, there's ways to use your time better, and ways to use it worse. Here, I try to document what's worked best for me.
+description: How to win I guess
 
 ---
 
@@ -62,3 +62,5 @@ Snapshots are your best friend. They let you make checkpoints and confidently tr
 Grind sessions get boring, and its easy to lose motivation to continue working. Thats why working with your teammates, even if you're learning completely separate topics, is so crucial. Despite the efficiency loss and ease of getting distracted, these types of sessions are what keep you consistent and excited for what you'll accomplish together.
 
 #### **CONCLUSION**
+
+While these are actionable steps, they dont develop the security mindset that truly elevates you in the competition. This is moreso a reminder of steps you need to be taking. If you want to plan long-term for how you want to develop your skills, read [Akshay's Post!](https://akshayrohatgi.com/blog/posts/How-To-Win-CyberPatriot/)
