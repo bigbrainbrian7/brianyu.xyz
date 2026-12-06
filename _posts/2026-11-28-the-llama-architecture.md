@@ -22,7 +22,7 @@ Imagine you're squeezing the flow through a pipe. At each residual path, fluid i
 
 But what about the flow introduced at the very last step? It only gets compressed once! Hence, the end water volume is largely comprised of the flow introduced at the last few steps, representing the large gradients. This is imbalanced with the small gradients from the very start, which have gotten compressed many times by many funnels.
 
-These large gradients can create sporadic jumps in weights (impacting optimal gradient descent) and mess up adaptive optimizers. [Xiong et. al]() investigated this, and demonstrated why warmup steps are necessary. In warmup, the learning rate slowly ramps up, so the initial steps are appropriately sized, despite the large gradients. Eventually, as the top layer reaches an optimal token distribution, it's gradient will decrease, balancing out with the lower layers, creating a more uniform distribution of gradients, and enabling us to use a higher learning rate.
+These large gradients can create sporadic jumps in weights (impacting optimal gradient descent) and mess up adaptive optimizers. [Xiong et. al](https://arxiv.org/abs/2002.04745) investigated this, and demonstrated why warmup steps are necessary. In warmup, the learning rate slowly ramps up, so the initial steps are appropriately sized, despite the large gradients. Eventually, as the top layer reaches an optimal token distribution, it's gradient will decrease, balancing out with the lower layers, creating a more uniform distribution of gradients, and enabling us to use a higher learning rate.
 
 However, what Xiong proposed is that we use Pre-LN: placing the normalization right before activations are inputted into the residual paths, and away from the main path.
 

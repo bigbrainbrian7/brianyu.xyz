@@ -11,12 +11,12 @@ It's been a quite a few months since I got interested in Large Language Models (
 
 As much as I believe that spending your entire life savings on local hardware is not necessary, there might be some truth hidden underneath. Local models have become really powerful, and can handle many of the everyday (including coding) tasks. So, I wanted to learn about inference engines, the software that runs LLMs, in hopes that I can gain more perspective on running them locally.
 
-Inspired by Andrej's [llama2.c]()
+Inspired by Andrej's [llama2.c](https://github.com/karpathy/llama2.c)
 
 ## What's the goal, exactly?
 Build a inference engine and optimize it on my local hardware (Lenovo Legion Pro 5 Gen 8 | Intel i9-13900HX | RTX 4060).
 
-What I don't do: gpu support ([in the next post!]()), non llama3-architectures, multi-batch inference.
+What I don't do: gpu support (in the next post!), non llama3-architectures, multi-batch inference.
 
 ## Background
 
@@ -30,7 +30,7 @@ This project was optimized on the Llama 3 tinystories model. What even is Llama 
 
 Llama typically means, or in some way references, Meta's family of LLMs. First released in 2023, LLaMA (Large Language Model Meta AI) provided competition to proprietary models, garnered interest around open weight models, and gave a powerful locally hostable alternative. llama.cpp, the most popular inference engine for local hosting, was built specifically to serve the original Llama models right after release. Even though its now outgrown this specific model family, it still goes to show how impactful Llama models have been.
 
-There's a few differences from the Llama 3 model I'm optimizing for to the model shown in [Attention is All You Need]() (the paper that introduces the transformer architecture). Though I won't go into them in depth here, you can read about them in my [other post]({% post_url 2026-11-28-the-llama-architecture %}).
+There's a few differences from the Llama 3 model I'm optimizing for to the model shown in [Attention is All You Need](https://arxiv.org/abs/1706.03762) (the paper that introduces the transformer architecture). Though I won't go into them in depth here, you can read about them in my [other post]({% post_url 2026-11-28-the-llama-architecture %}).
 
 ### Local vs Production
 
