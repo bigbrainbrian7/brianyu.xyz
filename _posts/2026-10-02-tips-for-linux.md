@@ -3,7 +3,7 @@ layout: post
 title:  "10 Essential Steps to Win CyberPatriot"
 date:   2026-10-02
 categories: CyberPatriot
-description: How to win I guess
+description: The must not forget steps that I learned the hard way
 
 ---
 
